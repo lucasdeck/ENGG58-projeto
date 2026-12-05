@@ -1,0 +1,93 @@
+\chapter{Problemas encontrados}
+\label{cap:problemas}
+
+Este capítulo apresenta a lista consolidada de problemas, resultante da
+união da inspeção técnica e do relato de experiência
+(Seção~\ref{sec:avaliadores}); a contribuição de cada fonte é discutida
+na Seção~\ref{sec:consolidacao}. Cada problema recebe um identificador com
+o prefixo da plataforma (\textbf{S} para Steam e \textbf{P} para
+PlayStation Store) e é descrito em um quadro no formato do Exemplo 10.1
+de \citeonline{barbosa2010ihc}: local, tipo de local, heurísticas
+violadas, severidade, descrição, justificativa e sugestão. Os quadros de
+cada loja estão ordenados da maior para a menor severidade.
+
+\section{Visão geral}
+
+A lista consolidada reúne \textbf{23 problemas}: 10 na Steam e 13 na
+PlayStation Store (Tabela~\ref{tab:resumo-heuristicas}). Além de ter
+mais problemas, a PlayStation Store tem severidade média um pouco maior
+(2,15 contra 1,90) e o dobro de problemas grandes (grau 3): quatro
+contra dois (Tabela~\ref{tab:severidade-origem}). Nenhum problema foi
+julgado catastrófico, pois em ambas as lojas foi possível concluir a
+tarefa.
+
+\input{secoes/tabelas/tabela-heuristicas}
+
+\input{secoes/tabelas/grafico-heuristicas}
+
+O perfil das violações é diferente em cada loja
+(Figura~\ref{fig:heuristicas}). Na Steam, a heurística mais violada é a
+de \emph{projeto estético e minimalista} (H7), associada à densidade de
+informação da página inicial, dos resultados de busca e da seção de
+edições; seguem-se \emph{correspondência com o mundo real} (H2),
+\emph{reconhecimento em vez de memorização} (H5) e \emph{flexibilidade e
+eficiência} (H6), com duas violações cada. Na PlayStation Store destaca-se \emph{consistência e
+padronização} (H4), com cinco violações e nenhuma na Steam, seguida de
+\emph{correspondência com o mundo real} (H2), \emph{visibilidade do
+estado do sistema} (H1) e \emph{reconhecimento em vez de memorização}
+(H5). A PlayStation Store não teve violações de \emph{prevenção de
+erros} (H8), \emph{recuperação de erros} (H9) nem \emph{ajuda e
+documentação} (H10); na Steam, H8, H9 e H10 aparecem uma vez cada
+(S08, S02 e S07).
+
+\input{secoes/tabelas/tabela-severidade}
+
+Quanto à origem, cerca de metade dos problemas de cada loja (5 de 10 na Steam e 6 de 13 na PlayStation Store) foi apontada tanto
+pela inspeção técnica quanto pelo relato de experiência, o que reforça
+sua relevância. A inspeção técnica acrescentou problemas que o uso não
+evidencia, como inconsistências de terminologia e de formato numérico e
+o texto acessível incorreto (P13); o relato acrescentou o problema de
+\textit{feedback} na remoção de itens do carrinho da PlayStation Store
+(P11), que só aparece na interação autenticada.
+
+O relato também mostra onde estão as maiores dificuldades de cada loja.
+Na escala de 0 a 3, a dificuldade média relatada foi de 0,88 na Steam e
+de 1,00 na PlayStation Store. Na Steam, os pontos mais difíceis foram
+entender o que a edição Deluxe acrescenta (dificuldade 3), achar o jogo
+pela área de promoções e a busca com erro de digitação (dificuldade 2).
+Na PlayStation Store, foram encontrar o botão de lista de desejos e
+remover o item do carrinho (dificuldade 3), seguidos da comparação de
+edições (dificuldade 2). O relato completo está no
+Apêndice~\ref{ap:fichas}.
+
+\section{Steam}
+\label{sec:problemas-steam}
+
+\input{secoes/tabelas/fichas-steam}
+
+\section{PlayStation Store}
+\label{sec:problemas-psstore}
+
+\input{secoes/tabelas/fichas-psstore}
+
+\section{Consolidação entre os avaliadores}
+\label{sec:consolidacao}
+
+A Tabela~\ref{tab:severidade-origem} mostra a origem de cada registro na
+lista consolidada. Dos 23 problemas, 11 foram apontados pelas duas
+fontes (5 na Steam e 6 na PlayStation Store) e reunidos em um único
+registro; outros 11 vieram apenas da inspeção técnica (5 e 6) e um
+apenas do relato de experiência (P11).
+
+Os achados exclusivos da inspeção técnica concentram-se em rótulos,
+terminologia e estrutura das páginas, como os resultados de busca com
+ruído (S03), a nomenclatura das edições (P06), a oferta de assinatura
+entre as edições (P09) e o texto acessível incorreto (P13): aspectos que
+o usuário nem sempre percebe, mas que contrariam as heurísticas. O
+relato, por sua vez, foi decisivo para a severidade: todos os seis
+problemas de grau 3 têm origem T+E ou E, e a dificuldade relatada (0 a 3)
+serviu para elevar ou manter a severidade proposta na inspeção. O
+problema P11, remoção do carrinho sem \textit{feedback}, só foi notado no
+uso, porque a inspeção técnica analisou o carrinho da PlayStation Store
+a partir de capturas. Não houve discordância que levasse algum item ao
+grau 0.

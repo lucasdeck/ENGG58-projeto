@@ -1,0 +1,180 @@
+\chapter{Método}
+\label{cap:metodo}
+
+\section{Avaliação heurística}
+
+A avaliação heurística é um método de inspeção criado para encontrar
+problemas de usabilidade durante um processo de design iterativo
+\cite{nielsen1990heuristic,nielsen1994heuristic}. O avaliador percorre
+sistematicamente a interface e verifica se ela respeita um conjunto de
+diretrizes, as \emph{heurísticas}; cada violação é registrada como um
+problema potencial de IHC \cite[Seção 10.1.1]{barbosa2010ihc}. Por não
+envolver usuários, o método trata de experiências de uso potenciais, e
+não reais \cite[Seção 10.1]{barbosa2010ihc}.
+
+\section{Conjunto de heurísticas}
+
+Foram utilizadas as dez heurísticas de \citeonline{nielsen1993usability}
+na forma apresentada por \citeonline[Seção 10.1.1]{barbosa2010ihc}
+(Quadro~\ref{qua:heuristicas}).
+
+\begin{quadro}[htbp]
+  \caption{Heurísticas de Nielsen utilizadas}
+  \label{qua:heuristicas}
+  \centering\small
+  \begin{tabularx}{\textwidth}{|c|L{4.2cm}|Y|}
+    \hline
+    \textbf{Id} & \textbf{Heurística} & \textbf{Resumo} \\ \hline
+    H1 & Visibilidade do estado do sistema & Manter o usuário informado
+      por \textit{feedback} adequado e no tempo certo. \\ \hline
+    H2 & Correspondência entre o sistema e o mundo real & Usar termos e
+      conceitos familiares, em ordem natural e lógica. \\ \hline
+    H3 & Controle e liberdade do usuário & Oferecer ``saídas de
+      emergência'' claras e permitir desfazer e refazer. \\ \hline
+    H4 & Consistência e padronização & Palavras e ações iguais devem
+      significar o mesmo; seguir convenções da plataforma. \\ \hline
+    H5 & Reconhecimento em vez de memorização & Tornar objetos, ações e
+      opções visíveis. \\ \hline
+    H6 & Flexibilidade e eficiência de uso & Aceleradores e
+      personalização que sirvam a novatos e experientes. \\ \hline
+    H7 & Projeto estético e minimalista & Evitar informação irrelevante
+      que compita por atenção. \\ \hline
+    H8 & Prevenção de erros & Projetar para evitar que o problema
+      ocorra. \\ \hline
+    H9 & Ajudar a reconhecer, diagnosticar e recuperar-se de erros &
+      Mensagens em linguagem simples, precisas e construtivas. \\ \hline
+    H10 & Ajuda e documentação & Ajuda fácil de achar, focada na tarefa
+      e concisa. \\ \hline
+  \end{tabularx}
+  \fonte{Adaptado de \citeonline[Seção 10.1.1]{barbosa2010ihc}.}
+\end{quadro}
+
+\section{Escala de severidade}
+
+A severidade de cada problema considerou sua \emph{frequência}, seu
+\emph{impacto} e sua \emph{persistência}, na escala de
+\citeonline{nielsen1994heuristic} (Quadro~\ref{qua:severidade}). O grau
+0 foi reservado à consolidação, para o caso de um avaliador discordar
+de que o item seja um problema.
+
+\begin{quadro}[htbp]
+  \caption{Escala de severidade}
+  \label{qua:severidade}
+  \centering\small
+  \begin{tabularx}{\textwidth}{|c|l|Y|}
+    \hline
+    \textbf{Grau} & \textbf{Nome} & \textbf{Significado} \\
+    \hline
+    0 & Não é problema & Usado apenas na consolidação. \\ \hline
+    1 & Cosmético & Não precisa ser consertado, a menos que haja tempo. \\ \hline
+    2 & Pequeno & Conserto pode receber baixa prioridade. \\ \hline
+    3 & Grande & Importante; deve receber alta prioridade. \\ \hline
+    4 & Catastrófico & Deve ser consertado antes do lançamento; impede a
+      tarefa. \\ \hline
+  \end{tabularx}
+  \fonte{\citeonline[Seção 10.1.1]{barbosa2010ihc}.}
+\end{quadro}
+
+O local de cada problema foi classificado como \emph{pontual} (um único
+local), \emph{ocasional} (dois ou mais locais, casualmente) ou
+\emph{sistemático} (na estrutura geral da interface), registrando-se
+também os casos causados pela \emph{ausência} de um elemento.
+
+\section{Avaliadores e composição das avaliações}
+\label{sec:avaliadores}
+
+Os dois autores atuaram como avaliadores, cada um responsável por uma
+das duas fontes da avaliação, aplicadas às mesmas telas e à mesma
+tarefa. A divisão foi apresentada ao professor da disciplina e aprovada
+por ele.
+
+\begin{itemize}
+  \item \textbf{Inspeção técnica}, conduzida por Eduardo Lazarini
+  Fontana: exame sistemático de cada tela do escopo frente às dez
+  heurísticas, cobrindo estrutura da página, rótulos e terminologia,
+  consistência entre telas, \textit{feedback} das ações, prevenção e
+  tratamento de erros e organização da informação. Além da observação
+  visual, foram examinados a estrutura das páginas (rótulos de botões,
+  textos alternativos, opções de filtros e ordenação) e o comportamento
+  das ações de adicionar e remover itens. Cada achado foi registrado com
+  captura de tela, heurística, local e severidade proposta;
+  \item \textbf{Relato de experiência de uso}, conduzido por Lucas dos Santos Lima:
+  execução da tarefa nas duas lojas com registro, passo a passo, de
+  percepções, hesitações, dificuldades e expectativas frustradas, no
+  perfil de usuário definido na Seção~\ref{sec:escopo}.
+\end{itemize}
+
+Cada avaliador produziu seus registros sem acesso aos do outro, para que
+uma fonte não influenciasse a outra. Na consolidação
+(Seção~\ref{sec:consolidacao}), os dois compararam os registros, uniram
+em um só problema os pontos apontados pelas duas fontes e definiram a
+severidade final por consenso, considerando também a dificuldade
+relatada no uso. Cada problema indica sua origem: inspeção técnica (T),
+relato de experiência (E) ou ambas (T+E).
+
+\paragraph{Perfil.} Os dois avaliadores são estudantes de Engenharia
+da Computação cursando a disciplina, sem experiência profissional em
+IHC, e usam habitualmente tanto a Steam quanto a PlayStation Store.
+
+\section{Planejamento (framework DECIDE)}
+
+O planejamento seguiu o \textit{framework} DECIDE
+\cite{sharp2007interaction}, conforme apresentado na Seção 9.8 de
+\citeonline{barbosa2010ihc} (Quadro~\ref{qua:decide}).
+
+\begin{quadro}[htbp]
+  \caption{Planejamento da avaliação segundo o DECIDE}
+  \label{qua:decide}
+  \centering\small
+  \begin{tabularx}{\textwidth}{|L{3.6cm}|Y|}
+    \hline
+    \textbf{Atividade} & \textbf{Decisão} \\ \hline
+    \textbf{D} -- Determinar os objetivos & Comparar duas soluções de
+      design para o mesmo objetivo do usuário e identificar problemas na
+      interação e na interface de cada uma. \\ \hline
+    \textbf{E} -- Explorar perguntas & Perguntas Q1--Q3
+      (Seção~\ref{sec:perguntas}). \\ \hline
+    \textbf{C} -- Escolher os métodos & Avaliação heurística, por causa
+      do prazo da disciplina, da ausência de orçamento e da facilidade
+      de acesso às interfaces. \\ \hline
+    \textbf{I} -- Identificar questões práticas & Dois avaliadores, um
+      responsável pela inspeção técnica e outro pelo relato de
+      experiência;
+      versões \textit{web} em navegador de computador; contas
+      autenticadas; registro por capturas de tela e planilha de
+      problemas. \\ \hline
+    \textbf{D} -- Decidir sobre questões éticas & Sem participação de
+      usuários, não se aplicam os procedimentos da Seção 5.4.
+      Capturas de tela com uso exclusivamente acadêmico. \\ \hline
+    \textbf{E} -- Avaliar, interpretar e apresentar & Severidade pela
+      escala de Nielsen, consolidação por consenso, tabela de problemas
+      e matriz comparativa. Resultados tratados como indícios de
+      problemas potenciais. \\ \hline
+  \end{tabularx}
+  \fonte{Elaborado pelos autores.}
+\end{quadro}
+
+\section{Procedimento}
+
+O procedimento seguiu as atividades da Tabela 10.1 de
+\citeonline{barbosa2010ihc}:
+
+\begin{enumerate}
+  \item \textbf{Preparação}: definição das telas do escopo, do conjunto
+  de heurísticas e da planilha de registro (Apêndice~\ref{ap:fichas}).
+  \item \textbf{Coleta e interpretação individual}: na inspeção
+  técnica, a interface foi percorrida ao menos duas vezes: uma passada
+  para executar a tarefa completa e obter a visão de conjunto e outra
+  para examinar cada tela e seus elementos (estratégia por tela). O
+  relato de experiência foi registrado durante a execução da tarefa. Os
+  dois avaliadores trabalharam sem consultar os registros um do outro.
+  \item \textbf{Registro}: heurística violada, local, tipo de local,
+  severidade, justificativa e ideia de solução para cada problema.
+  \item \textbf{Julgamento de severidade}: frequência, impacto e
+  persistência, na escala de 1 a 4.
+  \item \textbf{Consolidação}: comparação dos achados da inspeção técnica
+  com o relato de experiência, união de duplicatas, novo julgamento e
+  severidade final por consenso entre os autores, registrando a origem
+  de cada problema.
+  \item \textbf{Relato}: redação deste relatório.
+\end{enumerate}

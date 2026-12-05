@@ -1,0 +1,207 @@
+% =====================================================================
+% Relatório técnico — Interface Homem-Máquina (UFBA)
+% Avaliação heurística comparativa: PlayStation Store × Steam
+%
+% Normas seguidas: ABNT NBR 10719 (relatório técnico e/ou científico),
+% NBR 14724 (formatação), NBR 6024 (numeração de seções), NBR 6027
+% (sumário), NBR 6028 (resumo), NBR 10520 (citações), NBR 6023
+% (referências) e Normas de Apresentação Tabular do IBGE (tabelas).
+%
+% Compilar: latexmk -pdf main.tex
+% =====================================================================
+\documentclass[
+  12pt,
+  oneside,
+  a4paper,
+  chapter=TITLE,   % seção primária em maiúsculas (NBR 6024)
+  section=TITLE,   % seção secundária em maiúsculas (NBR 6024)
+  english,
+  brazil,
+]{abntex2}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath}   % Times
+\usepackage{indentfirst}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[alf]{abntex2cite}
+
+\graphicspath{{figuras/}}
+
+% ---------------------------------------------------------------------
+% Títulos das seções (NBR 6024): todos em corpo 12, alinhados à
+% esquerda, diferenciados por maiúsculas e negrito.
+%   1 SEÇÃO PRIMÁRIA  -> maiúsculas, negrito
+%   1.1 SEÇÃO SECUNDÁRIA -> maiúsculas, sem negrito
+%   1.1.1 Seção terciária -> minúsculas, negrito
+% ---------------------------------------------------------------------
+\renewcommand{\ABNTEXchapterfont}{\rmfamily\bfseries}
+\renewcommand{\ABNTEXchapterfontsize}{\normalsize}
+\renewcommand{\ABNTEXsectionfont}{\rmfamily\mdseries}
+\renewcommand{\ABNTEXsectionfontsize}{\normalsize}
+\renewcommand{\ABNTEXsubsectionfont}{\rmfamily\bfseries}
+\renewcommand{\ABNTEXsubsectionfontsize}{\normalsize}
+\renewcommand{\ABNTEXsubsubsectionfont}{\rmfamily\itshape}
+\renewcommand{\ABNTEXsubsubsectionfontsize}{\normalsize}
+
+% ---------------------------------------------------------------------
+% Quadros (informação textual, bordas fechadas) — distintos de
+% tabelas (dados numéricos, laterais abertas), conforme IBGE.
+% ---------------------------------------------------------------------
+\newcommand{\quadroname}{Quadro}
+\newcommand{\listofquadrosname}{Lista de quadros}
+\newfloat[chapter]{quadro}{loq}{\quadroname}
+\newlistof{listofquadros}{loq}{\listofquadrosname}
+\newlistentry{quadro}{loq}{0}
+\counterwithout{quadro}{chapter}
+\renewcommand{\cftquadroname}{\quadroname\space}
+\renewcommand*{\cftquadroaftersnum}{\hfill--\hfill}
+\setfloatlocations{quadro}{hbtp}
+% Legendas fixas (sem flutuação) para fichas de problemas e capturas
+\newfixedcaption{\quadrofixo}{quadro}
+\newfixedcaption{\figurafixa}{figure}
+
+% ---------------------------------------------------------------------
+% Macros do projeto
+% ---------------------------------------------------------------------
+\newcommand{\pendente}[1]{\textcolor{red}{\textbf{[PENDENTE:} #1\textbf{]}}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+% Ficha de um problema (formato do Exemplo 10.1 de Barbosa e Silva).
+% #1 id, #2 plataforma e origem, #3 local, #4 tipo de local,
+% #5 heurística(s), #6 severidade, #7 descrição, #8 justificativa,
+% #9 sugestão
+\newcommand{\problema}[9]{%
+  \par\medskip\noindent\begin{minipage}{\textwidth}
+  \quadrofixo{Problema #1}
+  \label{qua:#1}
+  \centering\footnotesize
+  \begin{tabularx}{\textwidth}{|L{2.8cm}|Y|}
+    \hline
+    \multicolumn{2}{|l|}{\textbf{#1} -- #2} \\ \hline
+    Local & #3 (#4) \\ \hline
+    Heurística(s) & #5 \\ \hline
+    Severidade & #6 \\ \hline
+    Descrição & #7 \\ \hline
+    Justificativa & #8 \\ \hline
+    Sugestão & #9 \\ \hline
+  \end{tabularx}
+  \fonte{Elaborado pelos autores.}
+  \end{minipage}\par\medskip}
+
+% ---------------------------------------------------------------------
+% Dados do trabalho
+% ---------------------------------------------------------------------
+\titulo{Análise competitiva de usabilidade por avaliação heurística:
+  um estudo comparativo entre PlayStation Store e Steam}
+\autor{Lucas dos Santos Lima \and Eduardo Lazarini Fontana}
+\local{Salvador}
+\data{2026}
+\instituicao{%
+  UNIVERSIDADE FEDERAL DA BAHIA
+  \par
+  ESCOLA POLITÉCNICA
+  \par
+  CURSO DE ENGENHARIA DA COMPUTAÇÃO}
+\tipotrabalho{Relatório técnico}
+\preambulo{Relatório técnico apresentado à disciplina Interface
+  Homem-Máquina do curso de Engenharia da Computação da Universidade
+  Federal da Bahia, como trabalho final.}
+\orientador{Prof. Jes Cerqueira}
+\renewcommand{\orientadorname}{Professor:}
+
+\definecolor{blue}{RGB}{41,5,195}
+\makeatletter
+\hypersetup{
+  pdftitle={\@title},
+  pdfauthor={\@author},
+  pdfsubject={Relatório técnico: avaliação heurística comparativa PlayStation Store x Steam},
+  pdfkeywords={IHC}{avaliação heurística}{análise competitiva}{Steam}{PlayStation Store},
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=black,
+  bookmarksdepth=4
+}
+\makeatother
+
+\setsecnumdepth{subsection}
+\settocdepth{subsection}
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+
+\makeindex
+
+\begin{document}
+\selectlanguage{brazil}
+\frenchspacing
+
+% ---------------------------------------------------------------------
+% Elementos pré-textuais (NBR 10719)
+% ---------------------------------------------------------------------
+\imprimircapa
+\imprimirfolhaderosto
+
+\input{secoes/00-resumo}
+
+\pdfbookmark[0]{\listfigurename}{lof}
+\listoffigures*
+\cleardoublepage
+\pdfbookmark[0]{\listofquadrosname}{loq}
+\listofquadros*
+\cleardoublepage
+\pdfbookmark[0]{\listtablename}{lot}
+\listoftables*
+\cleardoublepage
+
+\begin{siglas}
+  \item[ABNT] Associação Brasileira de Normas Técnicas
+  \item[DECIDE] \textit{Determine, Explore, Choose, Identify, Decide, Evaluate} (framework de planejamento de avaliação)
+  \item[DLC] \textit{Downloadable content} (conteúdo adicional para download)
+  \item[IHC] Interação Humano-Computador
+  \item[PS] PlayStation
+  \item[PS Plus] PlayStation Plus (serviço de assinatura da Sony)
+  \item[UFBA] Universidade Federal da Bahia
+\end{siglas}
+
+\pdfbookmark[0]{\contentsname}{toc}
+\tableofcontents*
+\cleardoublepage
+
+% ---------------------------------------------------------------------
+% Elementos textuais
+% ---------------------------------------------------------------------
+\textual
+
+\input{secoes/01-introducao}
+\input{secoes/02-objetivos-escopo}
+\input{secoes/03-metodo}
+\input{secoes/04-problemas}
+\input{secoes/05-matriz-comparativa}
+\input{secoes/06-recomendacoes}
+\input{secoes/07-consideracoes-finais}
+
+% ---------------------------------------------------------------------
+% Elementos pós-textuais
+% ---------------------------------------------------------------------
+\postextual
+\bibliography{referencias}
+
+\begin{apendicesenv}
+\partapendices
+\input{secoes/A-fichas-individuais}
+\end{apendicesenv}
+
+
+\end{document}

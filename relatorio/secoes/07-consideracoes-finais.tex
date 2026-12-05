@@ -1,0 +1,77 @@
+\chapter{Considerações finais}
+\label{cap:consideracoes}
+
+Este trabalho aplicou a avaliação heurística como instrumento de
+análise competitiva entre a Steam e a PlayStation Store, na tarefa de
+encontrar um jogo em promoção, escolher a edição e adicioná-lo à lista
+de desejos e ao carrinho. A seguir, as perguntas da avaliação
+(Seção~\ref{sec:perguntas}) são respondidas com base na lista consolidada.
+
+\section{Respostas às perguntas da avaliação}
+
+\paragraph{Q1 -- Heurísticas mais violadas.} Na Steam, a heurística mais
+violada foi \emph{projeto estético e minimalista} (H7, três problemas),
+e os problemas mais graves envolveram \emph{reconhecimento em vez de
+memorização} e \emph{flexibilidade e eficiência} no acesso às promoções
+(S04) e na comparação de edições (S07). Na PlayStation Store,
+predominou \emph{consistência e padronização} (H4, cinco problemas),
+seguida de \emph{correspondência com o mundo real} (H2, quatro), e os
+problemas mais graves combinam falta de rótulos (P03), navegação
+dividida entre dois sites (P01), ausência de ordenação nas ofertas (P04)
+e falta de \textit{feedback} no carrinho (P11). A PlayStation Store teve
+mais problemas (13 contra 10) e maior severidade média (2,15 contra
+1,90).
+
+\paragraph{Q2 -- Visibilidade do estado e prevenção de erros.} A Steam
+resolve melhor esses aspectos nas ações sobre o carrinho e a lista de
+desejos: o botão muda de estado após cada ação, uma janela confirma a
+inclusão no carrinho e o botão ``In Cart'' impede a inclusão duplicada.
+Na PlayStation Store, a remoção de itens não dá retorno (P11) e o texto
+acessível informa um desconto inexistente (P13). Por outro lado, a
+PlayStation Store dá mais visibilidade ao estado da promoção, com data e
+hora de término, preço de lançamento e menor preço dos últimos 30 dias,
+e previne erros na busca ao corrigir termos digitados errado, enquanto
+a Steam devolve um resultado vazio (S02).
+
+\paragraph{Q3 -- Soluções transferíveis entre as lojas.} A PlayStation
+Store poderia adotar da Steam os rótulos textuais, a confirmação simples
+de carrinho e os filtros da lista de desejos; a Steam poderia adotar da
+PlayStation Store o item ``Ofertas'' no menu principal, a correção
+automática da busca e a informação de histórico de preço
+(Capítulo~\ref{cap:recomendacoes}).
+
+\section{Limitações}
+
+Os resultados devem ser lidos como indícios de problemas potenciais, e
+não como medidas de uso real: avaliações de IHC indicam tendências, e a
+ausência de um problema na inspeção não garante alta qualidade de uso
+\cite[Seção 9.7.5]{barbosa2010ihc}. Somam-se a isso as seguintes
+limitações:
+
+\begin{itemize}
+  \item \textbf{Número de avaliadores}: foram dois avaliadores, abaixo
+  dos três a cinco avaliadores recomendados por
+  \citeonline{nielsen1994heuristic}, o que reduz a proporção esperada
+  de problemas encontrados.
+  \item \textbf{Divisão das fontes}: cada fonte foi produzida por um único
+  avaliador. A inspeção técnica tende a captar melhor problemas de
+  rótulo, estrutura e consistência do que aspectos sentidos no uso,
+  como tempo de resposta e esforço de rolagem, e o relato reflete a
+  percepção de uma só pessoa; a combinação das duas atenua, mas não
+  elimina, essas limitações.
+  \item \textbf{Perfil dos avaliadores}: os autores são estudantes, e
+  não especialistas em IHC, e usam as duas lojas habitualmente; essa
+  familiaridade pode esconder dificuldades que um usuário novato
+  teria.
+  \item \textbf{Idioma}: a Steam foi avaliada com a interface em inglês,
+  configuração da conta do avaliador, enquanto a PlayStation Store
+  estava em português; isso afeta a comparação de terminologia.
+  \item \textbf{Plataforma}: avaliou-se apenas a versão \textit{web}; a
+  PlayStation Store foi concebida para o console, de modo que parte de
+  suas decisões de design, como ícones sem rótulo e cartões grandes,
+  pode funcionar melhor na TV com controle. Isso afeta a validade
+  ecológica do estudo \cite[Seção 9.8]{barbosa2010ihc}.
+  \item \textbf{Volatilidade}: lojas \textit{on-line} mudam com
+  frequência; os achados valem para a data das sessões (29/11/2026) e
+  para o jogo escolhido.
+\end{itemize}

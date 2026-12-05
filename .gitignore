@@ -1,0 +1,23 @@
+# Artefatos do LaTeX
+relatorio/*.aux
+relatorio/*.bbl
+relatorio/*.blg
+relatorio/*.brf
+relatorio/*.fdb_latexmk
+relatorio/*.fls
+relatorio/*.idx
+relatorio/*.ilg
+relatorio/*.ind
+relatorio/*.lof
+relatorio/*.log
+relatorio/*.lot
+relatorio/*.loq
+relatorio/*.out
+relatorio/*.toc
+relatorio/*.synctex.gz
+
+# Vídeo da sessão (grande demais para o repositório)
+*.webm
+
+# Python
+__pycache__/

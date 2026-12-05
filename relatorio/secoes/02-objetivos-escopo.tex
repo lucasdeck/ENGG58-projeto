@@ -1,0 +1,103 @@
+\chapter{Objetivos e escopo da avaliação}
+\label{cap:objetivos}
+
+\section{Objetivo geral}
+
+Identificar e comparar problemas e boas práticas de usabilidade da
+PlayStation Store e da Steam no fluxo de busca e seleção de um jogo para
+compra.
+
+\section{Objetivos específicos}
+
+\begin{itemize}
+  \item Inspecionar as duas interfaces com base nas dez heurísticas de
+  Nielsen, tal como apresentadas na Seção 10.1.1 de
+  \citeonline{barbosa2010ihc};
+  \item Classificar cada problema encontrado quanto à heurística
+  violada, ao local de ocorrência e à severidade;
+  \item Comparar as soluções adotadas por cada loja para a mesma tarefa
+  em uma matriz competitiva;
+  \item Propor recomendações de reprojeto fundamentadas nos princípios e
+  diretrizes reunidos no Capítulo 8 do livro-base.
+\end{itemize}
+
+\section{Perguntas da avaliação}
+\label{sec:perguntas}
+
+Seguindo a atividade \emph{E -- Explorar perguntas} do DECIDE
+\cite[Seção 9.8]{barbosa2010ihc}, a avaliação busca responder:
+
+\begin{enumerate}[label=\textbf{Q\arabic*.}]
+  \item Quais heurísticas são violadas com maior frequência e
+  severidade em cada loja?
+  \item Em quais pontos da tarefa uma loja resolve melhor do que a outra
+  a visibilidade do estado do sistema e a prevenção de erros?
+  \item Quais soluções de uma loja poderiam ser adotadas pela outra?
+\end{enumerate}
+
+\section{Escopo}
+\label{sec:escopo}
+
+\paragraph{Tarefa avaliada.} Buscar um jogo em promoção, examinar seus
+detalhes e as edições disponíveis e adicioná-lo à lista de desejos ou ao
+carrinho. O pagamento fica fora do escopo. O Quadro~\ref{qua:passos}
+decompõe a tarefa nos passos usados para organizar a matriz
+comparativa.
+
+\begin{quadro}[htbp]
+  \caption{Passos da tarefa avaliada}
+  \label{qua:passos}
+  \centering\small
+  \begin{tabularx}{\textwidth}{|c|l|Y|}
+    \hline
+    \textbf{Passo} & \textbf{Nome} & \textbf{Descrição} \\ \hline
+    P1 & Entrada & Chegar à página inicial autenticado e orientar-se. \\ \hline
+    P2 & Busca & Procurar o jogo pelo nome. \\ \hline
+    P3 & Promoções & Localizar e filtrar a listagem de jogos em promoção. \\ \hline
+    P4 & Detalhes & Examinar a página do jogo (preço, desconto, mídia,
+         avaliações, classificação). \\ \hline
+    P5 & Edições & Comparar e selecionar a edição desejada. \\ \hline
+    P6 & Lista/Carrinho & Adicionar à lista de desejos e ao carrinho e
+         conferir o resultado. \\ \hline
+  \end{tabularx}
+  \fonte{Elaborado pelos autores.}
+\end{quadro}
+
+\paragraph{Perfil de usuário considerado.} Jogador adulto, habituado a
+compras \textit{on-line}, que já usa uma das lojas e tem pouca
+experiência com a outra. Como a inspeção exige que o avaliador se
+coloque no lugar de um usuário com perfil definido
+\cite[Seção 10.1]{barbosa2010ihc}, esse perfil orientou o julgamento
+dos problemas.
+
+\paragraph{Telas incluídas.} Página inicial, busca e resultados,
+listagem de promoções, página do jogo com seleção de edição, lista de
+desejos e carrinho.
+
+\paragraph{Jogo e cenário.} Antes das sessões foram comparados cinco
+jogos presentes nas duas lojas (Hogwarts Legacy, Red Dead Redemption 2,
+Resident Evil 4, Monster Hunter Wilds e Resident Evil Requiem), buscando
+um título em promoção nas duas e com edições equivalentes. Foi escolhido
+\textbf{Hogwarts Legacy}: as duas lojas oferecem Edição Padrão e Edição
+Digital Deluxe, e a Deluxe estava com 90\% de desconto em ambas
+(R\$~29,99 na Steam e R\$~34,99 na PlayStation Store); a Edição Padrão
+só tinha desconto na Steam. O cenário apresentado ao avaliador foi:
+``você soube que Hogwarts Legacy está em promoção; quer encontrá-lo,
+entender qual edição vale a pena e deixá-lo na lista de desejos ou no
+carrinho para decidir depois''. Para exercitar as heurísticas ligadas a
+erros, o roteiro incluiu buscas com erro de digitação (``hogwats'') e
+por um termo inexistente (``xyzjogo''), a tentativa de adicionar duas
+vezes o mesmo item e a remoção de um item do carrinho.
+
+\paragraph{Ambiente.} Versões \textit{web} das lojas
+(\url{https://store.steampowered.com} e
+\url{https://store.playstation.com/pt-br}), acessadas em computador com
+Linux, em 29/11/2026. O relato de experiência e as capturas de tela
+foram feitos no navegador Firefox, com janela de aproximadamente
+950~$\times$~975 pixels e contas autenticadas nas duas lojas. A inspeção
+técnica repetiu o fluxo em um navegador baseado em Chromium; nela, a
+PlayStation Store foi percorrida sem sessão autenticada nos passos P1 a
+P5, que são páginas públicas, e o passo P6 foi analisado a partir das
+capturas autenticadas. A interface da Steam estava configurada em inglês
+na conta usada, e a da PlayStation Store em português; os preços
+das duas estavam em reais.

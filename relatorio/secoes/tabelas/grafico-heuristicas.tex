@@ -1,0 +1,19 @@
+\begin{figure}[htbp]
+  \caption{Violações por heurística em cada loja}
+  \label{fig:heuristicas}
+  \centering
+  \begin{tikzpicture}
+    \begin{axis}[
+      ybar, bar width=7pt, width=\textwidth, height=6cm,
+      symbolic x coords={H1,H2,H3,H4,H5,H6,H7,H8,H9,H10}, xtick=data,
+      ymin=0, ylabel={Violações}, ytick distance=1,
+      legend style={at={(0.5,1.02)}, anchor=south, legend columns=2, draw=none},
+      nodes near coords, every node near coord/.append style={font=\scriptsize},
+    ]
+      \addplot[fill=gray!40, draw=gray!80] coordinates {(H1,1) (H2,2) (H3,1) (H4,0) (H5,2) (H6,2) (H7,3) (H8,1) (H9,1) (H10,1)};
+      \addplot[fill=blue!45, draw=blue!70] coordinates {(H1,3) (H2,4) (H3,1) (H4,5) (H5,3) (H6,2) (H7,2) (H8,0) (H9,0) (H10,0)};
+      \legend{Steam, PlayStation Store}
+    \end{axis}
+  \end{tikzpicture}
+  \fonte{Elaborada pelos autores.}
+\end{figure}
